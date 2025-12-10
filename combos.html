@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Piatto Pizza – Combos</title>
+
+<style>
+/* -------------------  ESTILOS GENERALES ------------------- */
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+/* -------------------  NAVBAR ------------------- */
+.navbar {
+    width: 100%;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e5e5;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo span {
+    color: #ffcc00;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #000;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #ffcc00;
+}
+
+.cart {
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* -------------------  TITULO ------------------- */
+.titulo {
+    text-align: center;
+    font-size: 35px;
+    margin-top: 30px;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+/* -------------------  GRID DE COMBOS ------------------- */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 35px;
+    padding: 0 40px 40px 40px;
+}
+
+.card {
+    border: 1px solid #e5e5e5;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    background: white;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.banda {
+    height: 10px;
+    background: #ffcc00;
+    margin: 10px 0 20px 0;
+    border-radius: 4px;
+}
+
+.card h3 {
+    font-size: 20px;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+.precio {
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #444;
+    height: 65px;
+}
+
+.acciones {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.acciones select {
+    padding: 6px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.acciones button {
+    background: #000;
+    color: #fff;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* ------------------- RESPONSIVE ------------------- */
+@media (max-width: 1000px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+</style>
+</head>
+<body>
+
+<!-- --------------------------------------------------------- -->
+<!-- ------------------------ NAVBAR -------------------------- -->
+<!-- --------------------------------------------------------- -->
+
+<header class="navbar">
+    <div class="logo">
+        <span>🍕</span> Suda Pizzas
+    </div>
+
+    <nav class="menu">
+        <a href="#">COMBOS</a>
+        <a href="#">CONTACTANOS</a>
+    </nav>
+
+    <div class="cart">🛒</div>
+</header>
+
+<!-- --------------------------------------------------------- -->
+<!-- ----------------------- CONTENIDO ------------------------ -->
+<!-- --------------------------------------------------------- -->
+
+<h1 class="titulo">COMBOS</h1>
+
+<section class="grid">
+
+    <!-- COMBO 1 -->
+    <div class="card">
+        <img src="https://piattopizza.com/wp-content/uploads/2025/04/Combo-Bonna-Xl-400x400.png" alt="">
+        <div class="banda"></div>
+        <h3>COMBO BONNA XL</h3>
+        <div class="precio">$47.99</div>
+        <p>Nuestro Combo Bonna XL contiene: Pizza Bonna (32 slices), 18 alitas, papas XL y gaseosa de 3L.</p>
+        <div class="acciones">
+            <select><option>1</option></select>
+            <button>ORDENAR</button>
+        </div>
+    </div>
+
+    <!-- COMBO 2 -->
+    <div class="card">
+        <img src="https://piattopizza.com/wp-content/uploads/2025/04/Combo-Parte-y-Comparte-400x400.png" alt="">
+        <div class="banda"></div>
+        <h3>COMBO PARTE Y COMPARTE</h3>
+        <div class="precio">$18.99</div>
+        <p>Pizza mediana (8 porciones), 6 alitas, papas fritas y gaseosa de 1L.</p>
+        <div class="acciones">
+            <select><option>1</option></select>
+            <button>ORDENAR</button>
+        </div>
+    </div>
+
+    <!-- COMBO 3 -->
+    <div class="card">
+        <img src="https://piattopizza.com/wp-content/uploads/2025/04/Combo-Personal-400x400.png" alt="">
+        <div class="banda"></div>
+        <h3>COMBO PERSONAL</h3>
+        <div class="precio">$5.99</div>
+        <p>Pizza personal (2 porciones), 4 alitas, papas fritas y gaseosa personal.</p>
+        <div class="acciones">
+            <select><option>1</option></select>
+            <button>ORDENAR</button>
+        </div>
+    </div>
+
+    <!-- COMBO 4 -->
+    <div class="card">
+        <img src="https://piattopizza.com/wp-content/uploads/2024/06/Combo-Dupla-400x400.png" alt="">
+        <div class="banda"></div>
+        <h3>COMBO DUPLA</h3>
+        <div class="precio">$9.99</div>
+        <p>Pizza Bambina (4 porciones), 4 alitas con salsa y 2 bebidas personales.</p>
+        <div class="acciones">
+            <select><option>1</option></select>
+            <button>ORDENAR</button>
+        </div>
+    </div>
+
+    <!-- COMBO 5 -->
+    <div class="card">
+        <img src="https://piattopizza.com/wp-content/uploads/2024/05/Combo-Famliar-1-400x400.png" alt="">
+        <div class="banda"></div>
+        <h3>COMBO FAMILIAR</h3>
+        <div class="precio">$24.99</div>
+        <p>Pizza Familiar (12 porciones), 6 alitas, papas fritas artesanales y bebida de 2L.</p>
+        <div class="acciones">
+            <select><option>1</option></select>
+            <button>ORDENAR</button>
+        </div>
+    </div>
+
+    <!-- COMBO 6 -->
+    <div class="card">
+        <img src="https://piattopizza.com/wp-content/uploads/2023/05/Combo-Kids-Box-400x400.png" alt="">
+        <div class="banda"></div>
+        <h3>COMBO KIDS BOX</h3>
+        <div class="precio">$4.99</div>
+        <p>Pizza personal, choco sorpresa, papas fritas y jugo pequeño.</p>
+        <div class="acciones">
+            <select><option>1</option></select>
+            <button>ORDENAR</button>
+        </div>
+    </div>
+
+    <!-- COMBO 7 -->
+    <div class="card">
+        <img src="https://piattopizza.com/wp-content/uploads/2023/05/mega-familiar-400x400.jpg" alt="">
+        <div class="banda"></div>
+        <h3>COMBO MEGA FAMILIAR</h3>
+        <div class="precio">$32.99</div>
+        <p>Pizza Jumpaitto (16 porciones), 8 alitas, papas fritas y bebida de 1.5L.</p>
+        <div class="acciones">
+            <select><option>1</option></select>
+            <button>ORDENAR</button>
+        </div>
+    </div>
+
+    <!-- COMBO 8 -->
+    <div class="card">
+        <img src="https://piattopizza.com/wp-content/uploads/2020/05/Combo-cumpleano-400x400.png" alt="">
+        <div class="banda"></div>
+        <h3>COMBO CUMPLEAÑOS</h3>
+        <div class="precio">$40.95</div>
+        <p>Pizza Bonna (32 porciones), brownie, vela de cumpleaños y botella de vino.</p>
+        <div class="acciones">
+            <select><option>1</option></select>
+            <button>ORDENAR</button>
+        </div>
+    </div>
+
+</section>
+
+</body>
+</html>

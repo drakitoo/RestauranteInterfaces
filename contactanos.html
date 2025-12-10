@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contáctanos - Piatto Pizza</title>
+
+    <style>
+        /* === Estilos globales === */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #fafafa;
+        }
+
+        /* === Barra Superior === */
+        .topbar {
+            width: 100%;
+            background: #d62828;
+            padding: 15px 30px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        .nav a.active,
+        .nav a:hover {
+            border-bottom: 2px solid white;
+        }
+
+        /* === Contenido de Contacto === */
+        .contact-container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 50px auto;
+            text-align: center;
+        }
+
+        .contact-container h1 {
+            font-size: 40px;
+            margin-bottom: 5px;
+        }
+
+        .subtext {
+            color: #555;
+            margin-bottom: 40px;
+        }
+
+        .contact-card {
+            display: flex;
+            gap: 40px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .contact-form, .contact-info {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            width: 350px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .contact-form label {
+            display: block;
+            text-align: left;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        .contact-form textarea {
+            height: 120px;
+            resize: none;
+        }
+
+        button {
+            margin-top: 15px;
+            width: 100%;
+            padding: 12px;
+            background: #d62828;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background: #b71d1d;
+        }
+
+        .contact-info h2 {
+            margin-bottom: 10px;
+            color: #d62828;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Barra superior -->
+    <header class="topbar">
+        <div class="logo">SUDA PIZZA</div>
+        <nav class="nav">
+            <a href="index.html">Inicio</a>
+            <a href="combos.html">Combos</a>
+        </nav>
+    </header>
+
+    <!-- Sección principal -->
+    <section class="contact-container">
+        <h1>Contáctanos</h1>
+        <p class="subtext">¿Tienes dudas, pedidos especiales o sugerencias? ¡Estamos para ayudarte!</p>
+
+        <div class="contact-card">
+            <!-- Formulario -->
+            <form class="contact-form">
+                <label>Nombre</label>
+                <input type="text" placeholder="Tu nombre">
+
+                <label>Correo</label>
+                <input type="email" placeholder="tucorreo@gmail.com">
+
+                <label>Mensaje</label>
+                <textarea placeholder="Escribe tu mensaje aquí..."></textarea>
+
+                <button type="submit">Enviar mensaje</button>
+            </form>
+
+            <!-- Información -->
+            <div class="contact-info">
+                <h2>Información</h2>
+                <p><strong>📍 Dirección:</strong> Av. Principal 123, Ecuador</p>
+                <p><strong>📞 Teléfono:</strong> +593 999 999 999</p>
+                <p><strong>📧 Email:</strong> contacto@piattopizza.com</p>
+
+                <h2>Horarios</h2>
+                <p>Lunes a Viernes: 10AM – 10PM</p>
+                <p>Sábados y Domingos: 11AM – 11PM</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
